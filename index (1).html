@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shane Nelson</title>
+</head>
+<body bgcolor="#ffffff" text="#000000" link="#0000ee" vlink="#551a8b">
+
+<table width="100%" cellpadding="8">
+<tr>
+<td valign="top">
+
+<h1>Shane Nelson</h1>
+
+<p>
+Post-Baccalaureate Research Intern<br>
+<a href="https://www.cs.washington.edu/">Paul G. Allen School of Computer Science &amp; Engineering</a><br>
+University of Washington<br>
+Seattle, WA
+</p>
+
+<p>
+Email: shanenelson1117 at gmail dot com<br>
+<a href="cv.html">CV</a> |
+<a href="https://github.com/shanenelson1117">GitHub</a> |
+<a href="#">LinkedIn</a>
+</p>
+
+</td>
+<td valign="top" align="right" width="220">
+<!-- Replace this placeholder with: <img src="me.jpg" alt="Photo of Shane Nelson" width="200"> -->
+<img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='250'%3E%3Crect width='200' height='250' fill='%23dddddd'/%3E%3Ctext x='100' y='130' font-family='serif' font-size='16' text-anchor='middle' fill='%23555555'%3Ephoto%3C/text%3E%3C/svg%3E" alt="Photo of Shane Nelson" width="200" height="250">
+</td>
+</tr>
+</table>
+
+<hr>
+
+<p>
+[ <a href="#about">About</a> |
+<a href="#research">Research</a> |
+<a href="#publications">Publications</a> |
+<a href="#projects">Projects</a> |
+<a href="#mentoring">Mentoring</a> |
+<a href="#misc">Misc</a> ]
+</p>
+
+<h2><a name="about"></a>About</h2>
+
+<p>
+I am a post-baccalaureate research intern in the UW Computer Systems Lab, advised by
+<a href="https://homes.cs.washington.edu/~baris/">Baris Kasikci</a>.
+I recently finished a B.S. in Computer Science and a B.A. in Political Science at the University of Washington.
+</p>
+
+<p>
+I am interested in building optimized computer systems by codesigning architecture and operating systems.
+My work so far is in microarchitecture, focused on novel CPU caching techniques: cost-aware replacement policies,
+prefetching, and front-end optimizations that reduce L1I pollution.
+I also enjoy building systems at other layers, including an out-of-order RISC-V core in RTL,
+a multicore OS, and a user-level threading runtime.
+</p>
+
+<p>
+I am applying to Ph.D. programs this cycle.
+</p>
+
+<p>
+Outside of work I play and watch hockey, cook new things, and explore the city.
+</p>
+
+<h2><a name="research"></a>Research</h2>
+
+<p>
+My current work asks whether instructions can be prefetched directly onto a CPU queue, enabling
+selective caching of fetches, and how replacement policies can use whole-processor stall signals
+at every level of the cache hierarchy.
+I work on this with Matthew Giordano and Baris Kasikci in collaboration with Samsung.
+</p>
+
+<p>
+Previously, I studied techniques for reducing execute-time branch miss resolution latency,
+implementing cache replacement and prefetching schemes in Scarab and gem5 that target loads feeding branch calculations.
+</p>
+
+<h2><a name="publications"></a>Publications</h2>
+
+<ul>
+<li>
+Matthew Giordano*, <b>Shane Nelson</b>*, Baris Kasikci.
+<i>Catalyst: A Cost- and Type-Aware Cache Replacement Policy.</i>
+Under submission to ISCA 2027.
+[<a href="https://github.com/shanenelson1117/papers/blob/main/Catalyst_Paper.pdf">pdf</a>]
+<br>
+<small>* equal contribution</small>
+</li>
+</ul>
+
+<h2><a name="projects"></a>Projects</h2>
+
+<ul>
+<li>
+<b>Barrelfish multicore OS</b> (CSE 481A capstone, 2026).
+Designed IPC for a multicore exokernel using empirical benchmarking, and built pipes, redirection, and
+background tasks on top. 3.6x lower IPC latency than xv6.
+[<a href="https://github.com/shanenelson1117/papers/blob/main/OS_Capstone_Eval_and_Design_Shane_Nelson.pdf">report</a>]
+</li>
+<br>
+<li>
+<b>Out-of-order RV32IM CPU in SystemVerilog</b> (2025&ndash;).
+Tomasulo's algorithm, g-share predictor, RAS, reorder buffer, exceptions and privilege modes.
+[<a href="https://github.com/shanenelson1117/OoO_CPU/">code</a>]
+</li>
+<br>
+<li>
+<b>User-level many-to-many threading library in C</b> (2026).
+Green threads with work-stealing over lock-free deques, signal-based preemption, and sync primitives.
+[<a href="https://github.com/shanenelson1117/UserThreads/">code</a>]
+</li>
+</ul>
+
+<h2><a name="mentoring"></a>Mentoring and Service</h2>
+
+<ul>
+<li>Academic mentor, Tau Kappa Epsilon (2022&ndash;2024): tutored new students and led twice-weekly study groups.</li>
+<li>Member, Computing for Environmental and Social Advocacy.</li>
+<li>Founder, Students for Clean Beaches.</li>
+</ul>
+
+<h2><a name="misc"></a>Misc</h2>
+
+<p>
+Languages: C, C++, SystemVerilog, Rust, Assembly, Java, Python, R.<br>
+Tools: Scarab, gem5, GDB, QEMU, Verilator, cocotb, Konata.
+</p>
+
+<hr>
+
+<p>
+<small>Last updated December 2026.</small>
+</p>
+
+</body>
+</html>
