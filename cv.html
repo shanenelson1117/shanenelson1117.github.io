@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shane Nelson - CV</title>
+</head>
+<body>
+
+<h1>Shane Nelson</h1>
+<p>
+Seattle, WA |
+<a href="#">Portfolio</a> |
+<a href="mailto:shanenelson1117@gmail.com">shanenelson1117@gmail.com</a> |
+<a href="https://github.com/shanenelson1117">GitHub</a> |
+<a href="#">linkedin</a>
+</p>
+
+<h2>Research Interests</h2>
+<p>
+I am interested in building optimized computer systems by codesigning architecture and operating systems. My work thus far is in microarchitecture and has focused on developing novel CPU caching techniques. For a technical example, my current work ponders prefetching instructions directly onto a CPU queue, enabling a host of optimization possibilities by selectively caching fetches. In the past, I have studied cost-aware replacement policies which decrease stall cycles by prioritizing the lines which tend to cause them, which led to a first author paper under review to ISCA 2027: Catalyst.
+</p>
+
+<h2>Education</h2>
+
+<h3>University of Washington &ndash; Seattle, WA</h3>
+<p>Sept 2024 &ndash; June 2026</p>
+<p><strong>Bachelor of Science: Computer Science</strong></p>
+<ul>
+<li>GPA: 3.94/4.0 Computer Science; 3.88/4.0 Cumulative (Phi Beta Kappa, 11 consecutive Dean's List quarters).</li>
+<li>Coursework Areas of Interest: OS, Architecture, Distributed Systems, Parallelism, Security, Compilers.</li>
+</ul>
+
+<h3>University of Washington &ndash; Seattle, WA</h3>
+<p>Sept 2021 &ndash; June 2026</p>
+<p><strong>Bachelor of Arts: Political Science</strong></p>
+
+<h2>Research Experience</h2>
+
+<h3>Post-Baccalaureate Research Intern, UW Computer Systems Lab &ndash; Seattle, WA</h3>
+<p>Jun 2026 &ndash; Current</p>
+<ul>
+<li>Studying CPU microarchitecture. Specifically, studying cache and load characteristics to enable a holistically designed replacement policy for all levels of caches.</li>
+<li>Researching front-end optimizations that decrease L1I pollution and enable early speculative resteering of the frontend.</li>
+<li>Developed a cost aware replacement policy that use whole-processor stall signals to reduce pipeline bubbles by prioritizing costly cachelines. Increased IPC by 2% above SoTA baseline on Google workloads. See <a href="https://github.com/shanenelson1117/papers/blob/main/Catalyst_Paper.pdf">Catalyst</a>.</li>
+<li>Presented my findings to an international team of 30+ computer architects from Samsung.</li>
+</ul>
+
+<h3>Undergraduate Research Assistant, UW Computer Systems Lab &ndash; Seattle, WA</h3>
+<p>Mar 2026 &ndash; Jun 2026</p>
+<ul>
+<li>Studied microarchitectural techniques aimed at reducing execute-time branch miss resolution latency.</li>
+<li>Implemented cache replacement and prefetching solutions which target loads which feed a branch target/direction calculation in the architectural simulators Scarab and Gem5.</li>
+</ul>
+
+<h3>Undergraduate Research Assistant, UW Political Science Department &ndash; Seattle, WA</h3>
+<p>Jan 2023 &ndash; Jun 2023</p>
+<ul>
+<li>Part of a small group of researchers (coders) tasked with evaluating the coordination between governments and non government militias in civil war contexts.</li>
+<li>Coded a large set of variables per case using publicly available datasets, peer-reviewed research articles, and larger works.</li>
+<li>Used statistical analysis to determine the effect of a host of variables on our research question.</li>
+</ul>
+
+<h2>Publications</h2>
+<ol>
+<li>
+Matthew Giordano*, Shane Nelson*, Baris Kasikci (2026). Catalyst: A Cost- and Type-Aware Cache Replacement Policy. [Under submission to ISCA 2027]. <a href="https://github.com/shanenelson1117/papers/blob/main/Catalyst_Paper.pdf">https://github.com/shanenelson1117/papers/blob/main/Catalyst_Paper.pdf</a>
+</li>
+</ol>
+<p>* indicates equal contribution.</p>
+
+<h2>Technical Projects</h2>
+
+<h3>Barrelfish Multi-core Operating System</h3>
+<p>CSE 481A: OS Capstone, Apr-Jun 2026</p>
+<p><a href="https://github.com/shanenelson1117/papers/blob/main/OS_Capstone_Eval_and_Design_Shane_Nelson.pdf">https://github.com/shanenelson1117/papers/blob/main/OS_Capstone_Eval_and_Design_Shane_Nelson.pdf</a></p>
+<ul>
+<li>Used empirical benchmarking to architect IPC design for a multi-core exokernel: measured per-process vs. per-thread intra-core LMP channels under contention and selected the per-thread design after data showed a 1,078%&rarr;26% reduction in blocked-waiter latency overhead; designed the cross-core IPC subsystem, validating near-linear throughput scaling per concurrent communication.</li>
+<li>Built concurrent process I/O infrastructure (pipes, redirection, background tasks) atop this IPC layer.</li>
+<li>Benchmarked the full system against xv6, finding 3.6x lower IPC latency and 13x higher bulk throughput versus its pipe implementation. Also contributed to virtual memory, process management, and multicore functionality.</li>
+</ul>
+
+<h3>Out-of-Order CPU with Privilege Levels in RTL</h3>
+<p>Aug 2025 &ndash; Current</p>
+<p><a href="https://github.com/shanenelson1117/OoO_CPU/">https://github.com/shanenelson1117/OoO_CPU/</a></p>
+<ul>
+<li>Designed and implemented an out-of-order CPU in SystemVerilog. Implemented the RV32IM ISA using Tomasulo's algorithm to allow simultaneous execution of multiple instructions, speculative execution with a g-share branch predictor, RAS, and reorder buffer. Added exception tracking and privilege modes (and associated control registers).</li>
+</ul>
+
+<h3>User-level Threading Library</h3>
+<p>Mar-May 2026</p>
+<p><a href="https://github.com/shanenelson1117/UserThreads/">https://github.com/shanenelson1117/UserThreads/</a></p>
+<ul>
+<li>Wrote a user-level many-to-many threading library in C akin to a simplified version of Rust's tokio. Implemented green threads with work-stealing scheduling across multiple kernel threads using lock-free deques, signal-based preemption, and synchronization primitives. Gained experience developing infrastructure to expose concurrency.</li>
+</ul>
+
+<h2>Other Experience</h2>
+
+<h3>Recruiting Intern, Group14 Technologies &ndash; Seattle, WA</h3>
+<p>July 2023 &ndash; Sept 2024</p>
+<ul>
+<li>Proposed to leadership a structured interview and hiring process to reduce bias and standardize hiring data.</li>
+<li>Successfully coordinated with 50+ managers in the company to compile a job description document for each role.</li>
+</ul>
+
+<h3>Academic Mentor, Tau Kappa Epsilon, Chi Chapter &ndash; Seattle, WA</h3>
+<p>Sept 2022 &ndash; Jun 2024</p>
+<ul>
+<li>Mentored a group of new students each year. Tutored them in math, programming, and political science.</li>
+<li>Led a study group twice a week and gained experience explaining and teaching introductory concepts. Helped to raise chapter GPA to 90th percentile for all UW chapters for academic year 2023-2024.</li>
+</ul>
+
+<h2>Miscellany</h2>
+<dl>
+<dt>Proficient Languages</dt>
+<dd>C, C++, SystemVerilog, Rust, Assembly Programming, Java, Python, R.</dd>
+<dt>Software tools</dt>
+<dd>Claude CLI, GDB, scripting, Scarab/Gem5, advanced Linux programming, QEMU.</dd>
+<dt>HW/RTL Verification tools</dt>
+<dd>Verilator, cocotb, Konata, Spike co-simulation, waveform debugging, regression testing.</dd>
+<dt>Design Experience</dt>
+<dd>Digital design, test writing, technical documentation writing, complex system debugging, lock free programming &amp; atomics, hardware validation, concurrency primitive design &amp; use.</dd>
+<dt>Community Involvement</dt>
+<dd>Computing for Environmental and Social Advocacy (Member), Students for Clean Beaches (Founder)</dd>
+</dl>
+
+</body>
+</html>
